@@ -1,0 +1,20 @@
+# Altium Designer cache, history, and preview folders
+History/
+__Previews/
+
+# Generated logs and output folders
+Project Logs*/
+Project Outputs*/
+
+# Temporary, preview, and status files
+*.PrjPCBStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.log
+debug.log
+Status Report.txt
+*~$*
+
+# OS junk
+.DS_Store
+Thumbs.db
